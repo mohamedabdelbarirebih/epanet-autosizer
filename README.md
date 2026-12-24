@@ -155,7 +155,6 @@ For a new version, change `version` in `pyproject.toml` first.
 **Mohamed Abdelbari Rebih** · [mohamedabdelbarirebih@gmail.com](mailto:mohamedabdelbarirebih@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/mohamedabdelbarirebih)
 
-The name and contacts shown in the program are in `engine/about.py`.
 
 ## Licence and thanks
 
