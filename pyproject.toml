@@ -1,0 +1,25 @@
+[project]
+name = "epanet-autosizer"
+version = "1.0.0"
+description = "Automatic water distribution network pipe-sizing (dimensionnement) tool powered by EPANET 2.2 (WNTR), inspired by WaterNetGen."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "wntr>=1.2.0",
+    "six>=1.16.0",
+    "pandas>=2.1.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "plotly>=5.22.0",
+    "streamlit>=1.36.0",
+    "customtkinter>=5.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pyinstaller>=6.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

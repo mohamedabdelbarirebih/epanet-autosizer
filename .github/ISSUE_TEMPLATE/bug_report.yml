@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a problem with EPANET Auto-Sizer
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem.
+        **Privacy warning:** This repository is public. Do **not** attach confidential water network files unless you are allowed to share them publicly (or replace them with a simplified example).
+
+  - type: input
+    id: tool_version
+    attributes:
+      label: EPANET Auto-Sizer version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows version
+      placeholder: "e.g. Windows 11 64-bit (23H2)"
+    validations:
+      required: true
+
+  - type: input
+    id: epanet_version
+    attributes:
+      label: EPANET version
+      placeholder: "e.g. EPANET 2.2 (or Not installed)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Explain what you clicked or ran so the problem can be repeated.
+      placeholder: |
+        1. Open ...
+        2. Choose rules ...
+        3. Click Size the pipes
+    validations:
+      required: true
+
+  - type: textarea
+    id: message
+    attributes:
+      label: Message shown
+      description: Copy the exact error or warning message shown by the tool (English or French).
+      placeholder: "Paste the message here"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra details (optional)
+      description: Screenshots or a public example network (.inp / .net), if useful. Remember that any attached file becomes public.
+    validations:
+      required: false

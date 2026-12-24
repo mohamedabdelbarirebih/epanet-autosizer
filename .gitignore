@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+dist_old/
+*.spec
+.agents
+.claude
+.streamlit/secrets.toml
+.env
+ANTIGRAVITY_PROMPT.md

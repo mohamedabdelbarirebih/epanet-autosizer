@@ -1,0 +1,20 @@
+{
+  "name": "Rural Gravity",
+  "description": "Rural gravity-fed network with lower minimum pressure and smaller branch DN.",
+  "catalog": "full",
+  "v_max": 1.8,
+  "v_min": 0.2,
+  "p_min": 10.0,
+  "p_max": 80.0,
+  "d_min_mm": 50.0,
+  "min_pn_bar": 4.0,
+  "pn_safety_factor": 1.0,
+  "pn_margin_bar": 0.5,
+  "check_static_pressure_for_pn": true,
+  "demand_nodes_only": true,
+  "update_roughness": true,
+  "enable_cost_polish": true,
+  "use_pda": false,
+  "fire_flow_ls": 0.0,
+  "fire_flow_p_min": 10.0
+}

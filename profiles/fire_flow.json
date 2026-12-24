@@ -1,0 +1,20 @@
+{
+  "name": "Fire Protection (17 L/s)",
+  "description": "Urban network sized for peak demand plus 17 L/s (60 m3/h) hydrant fire flow at >= 10 m residual pressure.",
+  "catalog": "full",
+  "v_max": 2.0,
+  "v_min": 0.3,
+  "p_min": 20.0,
+  "p_max": 60.0,
+  "d_min_mm": 90.0,
+  "min_pn_bar": 10.0,
+  "pn_safety_factor": 1.1,
+  "pn_margin_bar": 2.0,
+  "check_static_pressure_for_pn": true,
+  "demand_nodes_only": true,
+  "update_roughness": true,
+  "enable_cost_polish": true,
+  "use_pda": false,
+  "fire_flow_ls": 17.0,
+  "fire_flow_p_min": 10.0
+}

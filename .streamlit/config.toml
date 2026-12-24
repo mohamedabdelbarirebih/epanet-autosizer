@@ -1,0 +1,37 @@
+# Look of the Studio. No online font: the tool must work without internet.
+
+[server]
+maxUploadSize = 50
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+baseRadius = "8px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#0B63B5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F7"
+textColor = "#1F2328"
+borderColor = "#D0D7DE"
+greenColor = "#1A7F37"
+yellowColor = "#8A5A00"
+redColor = "#C62828"
+grayColor = "#57606A"
+
+[theme.dark]
+primaryColor = "#2F81D6"
+backgroundColor = "#1E1F22"
+secondaryBackgroundColor = "#2B2D31"
+textColor = "#E6E8EB"
+borderColor = "#3F4349"
+greenColor = "#4AC26B"
+yellowColor = "#E3B341"
+redColor = "#FF7B72"
+grayColor = "#A0A8B0"
