@@ -138,9 +138,7 @@ A CSV file with the columns `dn_mm`, `pn` or `pn_bar`, `inner_diameter_mm`, and 
 .\.venv\Scripts\python.exe build_dist.py --installer   # dist\EPANET-AutoSizer-Setup.exe and the ZIP
 ```
 
-Give `EPANET-AutoSizer-Setup.exe` to users: it installs without administrator rights, and running a newer one updates
-the tool. It is built with Inno Setup 6 (`winget install JRSoftware.InnoSetup`) from `installer/setup.iss`.
-For a new version, change `version` in `pyproject.toml` first.
+The installer runs without administrator rights and updates existing installations. It is built with Inno Setup 6 (`winget install JRSoftware.InnoSetup`) from `installer/setup.iss`.
 
 ## En français
 
@@ -155,10 +153,9 @@ For a new version, change `version` in `pyproject.toml` first.
 **Mohamed Abdelbari Rebih** · [mohamedabdelbarirebih@gmail.com](mailto:mohamedabdelbarirebih@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/mohamedabdelbarirebih)
 
-
 ## Licence and thanks
 
-Released under the [MIT License](LICENSE). Third-party components and licences are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Released under the [MIT License](LICENSE).
 
 Thanks to **EPANET** (U.S. EPA) and **WNTR** (Sandia National Laboratories).
 
